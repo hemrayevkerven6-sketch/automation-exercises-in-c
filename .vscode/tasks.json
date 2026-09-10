@@ -1,0 +1,39 @@
+{
+    "tasks": [
+        {
+            "label": "C/C++: gcc.exe build & run (terminal)",
+            "type": "shell",
+            "command": "taskkill /f /im \"${fileBasenameNoExtension}.exe\" >nul 2>&1 & \"C:\\MinGW\\bin\\gcc.exe\" -fdiagnostics-color=always -g \"${file}\" -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\" && \"${fileDirname}\\${fileBasenameNoExtension}.exe\"",
+            "options": {
+                "cwd": "${fileDirname}",
+                "shell": {
+                    "executable": "cmd.exe",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "focus": true,
+                "clear": true
+            },
+            "detail": "Compile with gcc then run the .exe. Use this for Ctrl+Shift+B / Play / F5."
+        },
+        {
+            "label": "C/C++: gcc.exe build active file",
+            "type": "shell",
+            "command": "taskkill /f /im \"${fileBasenameNoExtension}.exe\" >nul 2>&1 & \"C:\\MinGW\\bin\\gcc.exe\" -fdiagnostics-color=always -g \"${file}\" -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\"",
+        }
+    ],
+    "version": "2.0.0"
+}

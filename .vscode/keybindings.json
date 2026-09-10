@@ -1,0 +1,7 @@
+[
+    {
+        "key": "f5",
+        "command": "workbench.action.tasks.runTask",
+        "args": "C/C++: gcc.exe build & run (terminal)"
+    }
+]
